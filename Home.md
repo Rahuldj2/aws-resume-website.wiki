@@ -1,6 +1,9 @@
 # README: Deploying a Static Next.js App with Visitor Counter
 
 ## Project Overview
+
+![Screenshot 2025-01-25 173229](https://github.com/user-attachments/assets/55efee14-ff2c-415c-8aa2-feb5dc9f8c75)
+
 This project involves deploying a static Next.js TypeScript application to AWS S3 and using CloudFront as a CDN to serve the application. Additionally, it includes functionality to track the number of visitors to the site. Visitor count data is stored in DynamoDB and updated via an AWS Lambda function triggered by an API Gateway. An AWS CDK-based infrastructure configuration ensures seamless deployment of frontend updates to the S3 bucket.
 
 ---
