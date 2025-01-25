@@ -180,5 +180,4 @@ This setup ensures:
 - Accurate visitor tracking with minimal backend resources.
 - Seamless integration of frontend and backend updates.
 
-For any issues or enhancements, feel free to contribute or raise a ticket!
 
